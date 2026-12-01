@@ -1,23 +1,23 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T08:19:00+00:00",
+  "generated_at": "2026-12-01T02:00:05+00:00",
   "asn_table": {
    "count": 2592,
    "merged": 2592,
    "source": "local-fallback",
    "sha": "29cb1c3225d1",
-   "at": "2026-11-30T08:19:00+00:00"
+   "at": "2026-12-01T02:00:05+00:00"
   },
-  "local_fallback_streak": 154,
-  "last_success": "2026-11-30T08:19:00+00:00",
+  "local_fallback_streak": 155,
+  "last_success": "2026-12-01T02:00:05+00:00",
   "verdict_counts": {
-   "residential": 41,
-   "datacenter": 171,
-   "unknown": 5640
+   "residential": 42,
+   "datacenter": 172,
+   "unknown": 5667
   },
   "unknown_breakdown": {
-   "insufficient": 3167,
-   "no-ptr": 2442,
+   "insufficient": 3185,
+   "no-ptr": 2451,
    "mobile": 16,
    "academic": 15
   },
@@ -266,24 +266,24 @@
     "asn": {
      "asn": 3786,
      "in_hosting_list": false,
-     "at": "2026-10-20T17:04:57+00:00"
+     "at": "2026-12-01T02:02:26+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-10-20T17:04:57+00:00"
+     "at": "2026-12-01T02:02:26+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-10-20T17:02:28+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-20T17:02:28+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-10-20T17:02:28+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "KR",
    "asn": 3786,
    "isp": "LG DACOM Corporation"
@@ -2042,14 +2042,12 @@
    "isp": "FPT Telecom Company"
   },
   "1.52.64.38": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 18403,
-     "in_hosting_list": true,
-     "at": "2026-11-22T19:38:47+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-22T19:37:42+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -2317,6 +2315,28 @@
     "net": "datacenter",
     "count": 1,
     "first_at": "2026-10-27T22:12:59+00:00"
+   },
+   "how": "first",
+   "cc": "VN",
+   "asn": 18403,
+   "isp": "FPT Telecom Company"
+  },
+  "1.54.77.67": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 18403,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:01:45+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "first",
    "cc": "VN",
@@ -6596,6 +6616,28 @@
    "asn": 59815,
    "isp": "Kompeatelecom Ltd."
   },
+  "109.94.19.121": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 50009,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:02:06+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "RU",
+   "asn": 50009,
+   "isp": "QUARTZ TELECOM LLC"
+  },
   "109.94.21.10": {
    "net": "unknown",
    "raw_net": "datacenter",
@@ -7221,6 +7263,35 @@
     "first_at": "2026-11-14T17:59:35+00:00"
    },
    "how": "steady",
+   "cc": "JP",
+   "asn": 9605,
+   "isp": "NTT DOCOMO, INC."
+  },
+  "110.163.142.88": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 9605,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:00:34+00:00"
+    },
+    "hostname": {
+     "ptr": "mo110-163-142-88.fix.mopera.net",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:00:34+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
    "cc": "JP",
    "asn": 9605,
    "isp": "NTT DOCOMO, INC."
@@ -10854,6 +10925,35 @@
    "asn": 4766,
    "isp": "Korea Telecom"
   },
+  "112.171.113.91": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:20+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:20+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
   "112.171.193.76": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -11412,24 +11512,24 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-18T07:27:51+00:00"
+     "at": "2026-12-01T02:00:59+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-18T07:27:51+00:00"
+     "at": "2026-12-01T02:00:59+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-18T07:26:27+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-18T07:26:27+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-18T07:26:27+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "KR",
    "asn": 4766,
    "isp": "Korea Telecom"
@@ -16111,22 +16211,22 @@
     "asn": {
      "asn": 2519,
      "in_hosting_list": false,
-     "at": "2026-11-30T08:19:38+00:00"
+     "at": "2026-12-01T02:00:44+00:00"
     },
     "hostname": {
      "ptr": "115-179-206-241.east.xps.vectant.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-30T08:19:38+00:00"
+     "at": "2026-12-01T02:00:44+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-30T08:19:00+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-02T07:26:21+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-30T08:19:00+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -18880,24 +18980,24 @@
     "asn": {
      "asn": 9316,
      "in_hosting_list": false,
-     "at": "2026-10-16T04:33:00+00:00"
+     "at": "2026-12-01T02:01:58+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-10-16T04:33:00+00:00"
+     "at": "2026-12-01T02:01:58+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-10-16T04:30:50+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-16T04:30:50+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-10-16T04:30:50+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "KR",
    "asn": 9316,
    "isp": "DACOM-PUBNETPLUS"
@@ -19315,22 +19415,22 @@
     "asn": {
      "asn": 18126,
      "in_hosting_list": false,
-     "at": "2026-11-19T07:24:18+00:00"
+     "at": "2026-12-01T02:02:25+00:00"
     },
     "hostname": {
      "ptr": "118-104-101-56.area57b.commufa.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-19T07:24:18+00:00"
+     "at": "2026-12-01T02:02:25+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-19T07:23:42+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-06T19:23:22+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-19T07:23:42+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -19866,22 +19966,22 @@
     "asn": {
      "asn": 18126,
      "in_hosting_list": false,
-     "at": "2026-11-28T07:47:25+00:00"
+     "at": "2026-12-01T02:01:22+00:00"
     },
     "hostname": {
      "ptr": "118-105-225-45.area61a.commufa.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-28T07:47:25+00:00"
+     "at": "2026-12-01T02:01:22+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-28T07:46:07+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-06T06:42:14+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-28T07:46:07+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -19982,24 +20082,24 @@
     "asn": {
      "asn": 18126,
      "in_hosting_list": false,
-     "at": "2026-10-30T12:56:16+00:00"
+     "at": "2026-12-01T02:01:37+00:00"
     },
     "hostname": {
      "ptr": "118-105-5-203.area54a.commufa.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-10-30T12:56:16+00:00"
+     "at": "2026-12-01T02:01:37+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-10-30T12:54:10+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-30T12:54:10+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-10-30T12:54:10+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "JP",
    "asn": 18126,
    "isp": "Chubu Telecommunications Company, Inc."
@@ -20767,23 +20867,23 @@
     "asn": {
      "asn": 2516,
      "in_hosting_list": false,
-     "at": "2026-11-24T22:26:51+00:00"
+     "at": "2026-12-01T02:00:55+00:00"
     },
     "hostname": {
      "ptr": "KD118156222242.ppp-bb.dion.ne.jp",
      "signal": "residential",
      "matched": "ppp",
-     "at": "2026-11-24T22:26:51+00:00"
+     "at": "2026-12-01T02:00:55+00:00"
     }
    },
-   "checked_at": "2026-11-24T22:25:05+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-24T22:25:05+00:00",
    "streak": {
     "net": "residential",
     "count": 99,
-    "first_at": "2026-11-24T22:25:05+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "promote-ok",
+   "how": "steady",
    "cc": "JP",
    "asn": 2516,
    "isp": "KDDI CORPORATION"
@@ -24810,22 +24910,22 @@
     "asn": {
      "asn": 18278,
      "in_hosting_list": false,
-     "at": "2026-11-19T20:37:00+00:00"
+     "at": "2026-12-01T02:01:32+00:00"
     },
     "hostname": {
      "ptr": "107.55.82.118.cc9.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-19T20:37:00+00:00"
+     "at": "2026-12-01T02:01:32+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-19T20:35:24+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-04T05:51:22+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-19T20:35:24+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -26393,22 +26493,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-29T20:30:30+00:00"
+     "at": "2026-12-01T02:00:49+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-29T20:30:30+00:00"
+     "at": "2026-12-01T02:00:49+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-29T20:29:28+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-10T05:51:44+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-29T20:29:28+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -28124,22 +28224,22 @@
     "asn": {
      "asn": 17858,
      "in_hosting_list": false,
-     "at": "2026-10-19T04:41:51+00:00"
+     "at": "2026-12-01T02:02:04+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-10-19T04:41:51+00:00"
+     "at": "2026-12-01T02:02:04+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-10-19T04:39:18+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-15T04:37:32+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-10-19T04:39:18+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -28379,14 +28479,12 @@
    "isp": "TOKAI Communications Corporation"
   },
   "120.142.213.196": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 10036,
-     "in_hosting_list": true,
-     "at": "2026-11-22T19:39:33+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-22T19:37:42+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -31386,6 +31484,35 @@
    "asn": 4766,
    "isp": "Korea Telecom"
   },
+  "121.138.244.175": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:56+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:56+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
   "121.138.88.25": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -32147,22 +32274,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-16T22:00:28+00:00"
+     "at": "2026-12-01T02:00:36+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-16T22:00:28+00:00"
+     "at": "2026-12-01T02:00:36+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-16T21:59:49+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-18T11:02:59+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-16T21:59:49+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -33036,22 +33163,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-22T19:38:24+00:00"
+     "at": "2026-12-01T02:00:38+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-22T19:38:24+00:00"
+     "at": "2026-12-01T02:00:38+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-22T19:37:42+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-16T21:59:49+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-22T19:37:42+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -34514,24 +34641,24 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-11T14:32:00+00:00"
+     "at": "2026-12-01T02:01:30+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-11T14:32:00+00:00"
+     "at": "2026-12-01T02:01:30+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-11T14:29:38+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-11T14:29:38+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-11T14:29:38+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "KR",
    "asn": 4766,
    "isp": "Korea Telecom"
@@ -35094,22 +35221,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-28T07:48:35+00:00"
+     "at": "2026-12-01T02:02:09+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-28T07:48:35+00:00"
+     "at": "2026-12-01T02:02:09+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-28T07:46:07+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-14T06:20:14+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-28T07:46:07+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -39697,6 +39824,35 @@
    "asn": 4721,
    "isp": "JCOM"
   },
+  "122.255.218.223": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4721,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:28+00:00"
+    },
+    "hostname": {
+     "ptr": "122-255-218-223.cnc.jp",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:28+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "JP",
+   "asn": 4721,
+   "isp": "JCOM Co., Ltd."
+  },
   "122.26.176.224": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -43781,22 +43937,22 @@
     "asn": {
      "asn": 17858,
      "in_hosting_list": false,
-     "at": "2026-11-27T08:29:41+00:00"
+     "at": "2026-12-01T02:00:46+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-27T08:29:41+00:00"
+     "at": "2026-12-01T02:00:46+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-27T08:29:01+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-31T21:32:19+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-27T08:29:01+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -45753,22 +45909,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-24T22:25:55+00:00"
+     "at": "2026-12-01T02:00:51+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-24T22:25:55+00:00"
+     "at": "2026-12-01T02:00:51+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-24T22:25:05+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-18T07:26:27+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-24T22:25:05+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -45914,6 +46070,35 @@
     "net": "unknown",
     "count": 1,
     "first_at": "2026-11-30T08:19:00+00:00"
+   },
+   "how": "first",
+   "cc": "JP",
+   "asn": 9824,
+   "isp": "JCOM Co., Ltd."
+  },
+  "125.14.144.70": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 9824,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:40+00:00"
+    },
+    "hostname": {
+     "ptr": "125-14-144-70.rev.home.ne.jp",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:40+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "first",
    "cc": "JP",
@@ -47977,6 +48162,34 @@
    "cc": "JP",
    "asn": 2516,
    "isp": "DION (KDDI CORPORATION)"
+  },
+  "125.53.59.79": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 2516,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:39+00:00"
+    },
+    "hostname": {
+     "ptr": "KD125053059079.ppp-bb.dion.ne.jp",
+     "signal": "residential",
+     "matched": "ppp",
+     "at": "2026-12-01T02:01:39+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "JP",
+   "asn": 2516,
+   "isp": "KDDI CORPORATION"
   },
   "125.55.149.142": {
    "net": "unknown",
@@ -50455,18 +50668,26 @@
    "net": "unknown",
    "raw_net": "residential",
    "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
+    "asn": {
+     "asn": 17676,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:24+00:00"
+    },
+    "hostname": {
+     "ptr": "softbank126206011243.bbtec.net",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:01:24+00:00"
+    }
    },
-   "checked_at": "2026-11-09T22:20:18+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-09T22:20:18+00:00",
    "streak": {
     "net": "residential",
-    "count": 99,
-    "first_at": "2026-11-09T22:20:18+00:00"
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "promote-ok",
+   "how": "promote-wait",
    "cc": "JP",
    "asn": 17676,
    "isp": "SoftBank Corp."
@@ -50724,29 +50945,29 @@
    "isp": "SoftBank Corp."
   },
   "126.214.179.9": {
-   "net": "unknown",
+   "net": "residential",
    "raw_net": "residential",
    "reason": {
     "asn": {
      "asn": 17676,
      "in_hosting_list": false,
-     "at": "2026-11-27T08:29:31+00:00"
+     "at": "2026-12-01T02:01:36+00:00"
     },
     "hostname": {
      "ptr": "softbank126214179009.bbtec.net",
      "signal": "residential",
      "matched": "bb",
-     "at": "2026-11-27T08:29:31+00:00"
+     "at": "2026-12-01T02:01:36+00:00"
     }
    },
-   "checked_at": "2026-11-27T08:29:01+00:00",
-   "verdict_at": "2026-10-18T04:31:44+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
    "streak": {
     "net": "residential",
-    "count": 1,
-    "first_at": "2026-11-27T08:29:01+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "promote-wait",
+   "how": "promote-ok",
    "cc": "JP",
    "asn": 17676,
    "isp": "SoftBank Corp."
@@ -51964,6 +52185,34 @@
     "net": "residential",
     "count": 1,
     "first_at": "2026-10-21T17:11:15+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "JP",
+   "asn": 17676,
+   "isp": "SoftBank Corp."
+  },
+  "126.28.218.117": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 17676,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:11+00:00"
+    },
+    "hostname": {
+     "ptr": "softbank126028218117.bbtec.net",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:01:11+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "promote-wait",
    "cc": "JP",
@@ -54965,21 +55214,21 @@
     "asn": {
      "asn": 17676,
      "in_hosting_list": false,
-     "at": "2026-11-08T06:00:00+00:00"
+     "at": "2026-12-01T02:01:25+00:00"
     },
     "hostname": {
      "ptr": "softbank126084026071.bbtec.net",
      "signal": "residential",
      "matched": "bb",
-     "at": "2026-11-08T06:00:00+00:00"
+     "at": "2026-12-01T02:01:25+00:00"
     }
    },
-   "checked_at": "2026-11-08T05:59:00+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-30T22:18:36+00:00",
    "streak": {
     "net": "residential",
     "count": 1,
-    "first_at": "2026-11-08T05:59:00+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "promote-wait",
    "cc": "JP",
@@ -57239,6 +57488,34 @@
    "asn": 2497,
    "isp": "Internet Initiative Japan Inc."
   },
+  "133.218.189.167": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 2497,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:05+00:00"
+    },
+    "hostname": {
+     "ptr": "167.189.218.133.dy.bbexcite.jp",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:01:05+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "JP",
+   "asn": 2497,
+   "isp": "Internet Initiative Japan Inc."
+  },
   "133.218.193.193": {
    "net": "unknown",
    "reason": {
@@ -57615,6 +57892,35 @@
    "cc": "JP",
    "asn": 60068,
    "isp": "Datacamp Limited"
+  },
+  "139.101.173.133": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 18081,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:14+00:00"
+    },
+    "hostname": {
+     "ptr": "pkrh005-133.kcn.ne.jp",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:14+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "JP",
+   "asn": 18081,
+   "isp": "Kintetsu Cable Network Co., Ltd."
   },
   "14.10.120.193": {
    "net": "unknown",
@@ -58571,6 +58877,28 @@
    "asn": 10036,
    "isp": "DLIVE"
   },
+  "14.138.226.224": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 10036,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:01:17+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 10036,
+   "isp": "DLIVE"
+  },
   "14.138.226.242": {
    "net": "unknown",
    "raw_net": "datacenter",
@@ -58618,22 +58946,22 @@
     "asn": {
      "asn": 131933,
      "in_hosting_list": false,
-     "at": "2026-11-18T07:27:03+00:00"
+     "at": "2026-12-01T02:00:57+00:00"
     },
     "hostname": {
      "ptr": "ttv014148093.ttv.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-18T07:27:03+00:00"
+     "at": "2026-12-01T02:00:57+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-18T07:26:27+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-02T07:57:43+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-18T07:26:27+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -65276,24 +65604,24 @@
     "asn": {
      "asn": 4713,
      "in_hosting_list": false,
-     "at": "2026-11-25T21:41:16+00:00"
+     "at": "2026-12-01T02:01:48+00:00"
     },
     "hostname": {
      "ptr": "p1656209-ipxg06401aobadori.miyagi.ocn.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-25T21:41:16+00:00"
+     "at": "2026-12-01T02:01:48+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-25T21:40:15+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-25T21:40:15+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-25T21:40:15+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "JP",
    "asn": 4713,
    "isp": "NTT DOCOMO BUSINESS,Inc."
@@ -73465,22 +73793,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-21T19:14:46+00:00"
+     "at": "2026-12-01T02:00:41+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-21T19:14:46+00:00"
+     "at": "2026-12-01T02:00:41+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-21T19:14:01+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-16T04:30:50+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-21T19:14:01+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -75300,14 +75628,12 @@
    "isp": "OJSC \"Sibirtelecom\""
   },
   "178.206.211.248": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 28840,
-     "in_hosting_list": true,
-     "at": "2026-11-22T19:39:51+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-22T19:37:42+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -78278,6 +78604,35 @@
    "asn": 9617,
    "isp": "JCOM"
   },
+  "180.220.76.62": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 9617,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:19+00:00"
+    },
+    "hostname": {
+     "ptr": "zaqb4dc4c3e.rev.zaq.ne.jp",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:19+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "JP",
+   "asn": 9617,
+   "isp": "JCOM Co., Ltd."
+  },
   "180.221.239.185": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -79009,22 +79364,22 @@
     "asn": {
      "asn": 9318,
      "in_hosting_list": false,
-     "at": "2026-11-19T20:36:09+00:00"
+     "at": "2026-12-01T02:00:47+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-19T20:36:09+00:00"
+     "at": "2026-12-01T02:00:47+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-19T20:35:24+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-17T15:33:28+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-19T20:35:24+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -81020,22 +81375,22 @@
     "asn": {
      "asn": 17858,
      "in_hosting_list": false,
-     "at": "2026-11-14T22:23:14+00:00"
+     "at": "2026-12-01T02:01:16+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-14T22:23:14+00:00"
+     "at": "2026-12-01T02:01:16+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-14T22:22:33+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-06T00:02:38+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-14T22:22:33+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -83618,6 +83973,35 @@
     "net": "unknown",
     "count": 1,
     "first_at": "2026-10-24T15:56:19+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
+  "183.98.22.140": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:00:43+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:00:43+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "first",
    "cc": "KR",
@@ -87876,22 +88260,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-20T07:15:21+00:00"
+     "at": "2026-12-01T02:01:29+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-20T07:15:21+00:00"
+     "at": "2026-12-01T02:01:29+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-20T07:13:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-02T12:33:24+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-20T07:13:46+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -88563,6 +88947,35 @@
    "asn": 4766,
    "isp": "Korea Telecom"
   },
+  "210.104.86.97": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:54+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:54+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
   "210.105.208.88": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -88976,22 +89389,22 @@
     "asn": {
      "asn": 2527,
      "in_hosting_list": false,
-     "at": "2026-11-11T06:17:20+00:00"
+     "at": "2026-12-01T02:01:06+00:00"
     },
     "hostname": {
      "ptr": "fpd284a007.ap.nuro.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-11T06:17:20+00:00"
+     "at": "2026-12-01T02:01:06+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-11T06:16:36+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-22T04:43:06+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-11T06:16:36+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -89142,6 +89555,35 @@
    "cc": "JP",
    "asn": 23624,
    "isp": "Chukai Television Co,.Ltd."
+  },
+  "210.143.23.76": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 131931,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:22+00:00"
+    },
+    "hostname": {
+     "ptr": "c6-076.actv.ne.jp",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:22+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "JP",
+   "asn": 131931,
+   "isp": "Aomori Cable TV Co., Ltd."
   },
   "210.143.74.241": {
    "net": "unknown",
@@ -91013,6 +91455,35 @@
    "asn": 4766,
    "isp": "Korea Telecom"
   },
+  "211.104.223.91": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:27+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:27+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
   "211.104.245.44": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -91745,22 +92216,22 @@
     "asn": {
      "asn": 17529,
      "in_hosting_list": false,
-     "at": "2026-11-28T20:00:42+00:00"
+     "at": "2026-12-01T02:00:32+00:00"
     },
     "hostname": {
      "ptr": "h211-128-017-088.user.starcat.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-28T20:00:42+00:00"
+     "at": "2026-12-01T02:00:32+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-28T19:59:54+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-08T23:20:26+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-28T19:59:54+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -91832,22 +92303,22 @@
     "asn": {
      "asn": 59108,
      "in_hosting_list": false,
-     "at": "2026-11-12T23:40:29+00:00"
+     "at": "2026-12-01T02:02:15+00:00"
     },
     "hostname": {
      "ptr": "d-211-14-226-154.ftth.katch.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-12T23:40:29+00:00"
+     "at": "2026-12-01T02:02:15+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-12T23:37:56+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-15T04:37:32+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-12T23:37:56+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -92810,6 +93281,35 @@
    "cc": "KR",
    "asn": 4766,
    "isp": "KORNET"
+  },
+  "211.195.82.154": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:59+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:59+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
   },
   "211.195.98.172": {
    "net": "unknown",
@@ -94847,22 +95347,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-23T23:53:20+00:00"
+     "at": "2026-12-01T02:01:46+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-23T23:53:20+00:00"
+     "at": "2026-12-01T02:01:46+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-23T23:52:02+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-20T07:13:46+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-23T23:52:02+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -96383,22 +96883,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-10-24T11:00:16+00:00"
+     "at": "2026-12-01T02:01:14+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-10-24T11:00:16+00:00"
+     "at": "2026-12-01T02:01:14+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-10-24T10:58:05+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-07T13:21:55+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-10-24T10:58:05+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -98660,15 +99160,15 @@
     "asn": {
      "asn": 9009,
      "in_hosting_list": true,
-     "at": "2026-11-30T08:19:33+00:00"
+     "at": "2026-12-01T02:00:40+00:00"
     }
    },
-   "checked_at": "2026-11-30T08:19:00+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-24T09:52:18+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-30T08:19:00+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -98801,6 +99301,34 @@
    "cc": "KR",
    "asn": 17864,
    "isp": "SK Broadband Co Ltd"
+  },
+  "218.112.23.210": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 17676,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:34+00:00"
+    },
+    "hostname": {
+     "ptr": "softbank218112023210.bbtec.net",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:01:34+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "JP",
+   "asn": 17676,
+   "isp": "SoftBank Corp."
   },
   "218.112.39.161": {
    "net": "unknown",
@@ -102841,21 +103369,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-28T07:46:28+00:00"
+     "at": "2026-12-01T02:00:16+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-08-12.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-28T07:46:28+00:00"
+     "at": "2026-12-01T02:00:16+00:00"
     }
    },
-   "checked_at": "2026-11-28T07:46:07+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-25T08:30:41+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-28T07:46:07+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -103305,23 +103833,23 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:29:59+00:00"
+     "at": "2026-12-01T02:00:21+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-11-11.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:29:59+00:00"
+     "at": "2026-12-01T02:00:21+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 1,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "demote-fast",
+   "how": "steady",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
@@ -103449,23 +103977,23 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:29:56+00:00"
+     "at": "2026-12-01T02:00:20+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-12-01.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:29:56+00:00"
+     "at": "2026-12-01T02:00:20+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 1,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "demote-fast",
+   "how": "steady",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
@@ -103477,21 +104005,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-27T21:15:55+00:00"
+     "at": "2026-12-01T02:00:18+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-12-02.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-27T21:15:55+00:00"
+     "at": "2026-12-01T02:00:18+00:00"
     }
    },
-   "checked_at": "2026-11-27T21:15:30+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-27T21:15:30+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -103831,20 +104359,12 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.190": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 36599,
-     "in_hosting_list": false,
-     "at": "2026-11-22T19:38:00+00:00"
-    },
-    "hostname": {
-     "ptr": "public-vpn-12-14.vpngate.v4.open.ad.jp",
-     "signal": "datacenter",
-     "matched": "vpngate",
-     "at": "2026-11-22T19:38:00+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-22T19:37:42+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -103913,21 +104433,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:29:51+00:00"
+     "at": "2026-12-01T02:00:14+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-13-01.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:29:51+00:00"
+     "at": "2026-12-01T02:00:14+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-25T08:30:41+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -103935,21 +104455,29 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.194": {
-   "net": "unknown",
+   "net": "datacenter",
    "raw_net": "datacenter",
    "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
+    "asn": {
+     "asn": 36599,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:00:23+00:00"
+    },
+    "hostname": {
+     "ptr": "public-vpn-13-02.vpngate.v4.open.ad.jp",
+     "signal": "datacenter",
+     "matched": "vpngate",
+     "at": "2026-12-01T02:00:23+00:00"
+    }
    },
-   "checked_at": "2026-11-29T07:24:54+00:00",
-   "verdict_at": "2026-11-21T07:05:19+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 99,
-    "first_at": "2026-11-29T07:24:54+00:00"
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "steady",
+   "how": "demote-fast",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
@@ -104031,20 +104559,12 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.198": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 36599,
-     "in_hosting_list": false,
-     "at": "2026-11-28T20:00:03+00:00"
-    },
-    "hostname": {
-     "ptr": "public-vpn-13-06.vpngate.v4.open.ad.jp",
-     "signal": "datacenter",
-     "matched": "vpngate",
-     "at": "2026-11-28T20:00:03+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-28T19:59:54+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -104263,40 +104783,40 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.206": {
-   "net": "unknown",
-   "raw_net": "datacenter",
-   "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
-   },
-   "checked_at": "2026-11-26T21:29:46+00:00",
-   "verdict_at": "2026-11-21T07:05:19+00:00",
-   "streak": {
-    "net": "datacenter",
-    "count": 99,
-    "first_at": "2026-11-26T21:29:46+00:00"
-   },
-   "how": "steady",
-   "cc": "JP",
-   "asn": 36599,
-   "isp": "SoftEther Telecommunication Research Institute, LLC"
-  },
-  "219.100.37.207": {
    "net": "datacenter",
    "raw_net": "datacenter",
    "reason": {
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-30T08:19:11+00:00"
+     "at": "2026-12-01T02:00:29+00:00"
     },
     "hostname": {
-     "ptr": "public-vpn-13-15.vpngate.v4.open.ad.jp",
+     "ptr": "public-vpn-13-14.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-30T08:19:11+00:00"
+     "at": "2026-12-01T02:00:29+00:00"
     }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "demote-fast",
+   "cc": "JP",
+   "asn": 36599,
+   "isp": "SoftEther Telecommunication Research Institute, LLC"
+  },
+  "219.100.37.207": {
+   "net": "unknown",
+   "raw_net": "datacenter",
+   "reason": {
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-30T08:19:00+00:00",
    "verdict_at": "2026-11-22T06:46:04+00:00",
@@ -104317,21 +104837,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-29T20:29:36+00:00"
+     "at": "2026-12-01T02:00:56+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-13-16.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-29T20:29:36+00:00"
+     "at": "2026-12-01T02:00:56+00:00"
     }
    },
-   "checked_at": "2026-11-29T20:29:28+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-29T20:29:28+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -104441,21 +104961,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-29T20:30:20+00:00"
+     "at": "2026-12-01T02:00:27+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-14-04.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-29T20:30:20+00:00"
+     "at": "2026-12-01T02:00:27+00:00"
     }
    },
-   "checked_at": "2026-11-29T20:29:28+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-24T22:25:05+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-29T20:29:28+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -104643,20 +105163,12 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.22": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 36599,
-     "in_hosting_list": false,
-     "at": "2026-11-30T08:19:15+00:00"
-    },
-    "hostname": {
-     "ptr": "public-vpn-02-06.vpngate.v4.open.ad.jp",
-     "signal": "datacenter",
-     "matched": "vpngate",
-     "at": "2026-11-30T08:19:15+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-30T08:19:00+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -104809,21 +105321,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:30:03+00:00"
+     "at": "2026-12-01T02:00:25+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-test1-01.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:30:03+00:00"
+     "at": "2026-12-01T02:00:25+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-25T08:30:41+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -104885,21 +105397,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-30T08:19:03+00:00"
+     "at": "2026-12-01T02:00:12+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-02-09.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-30T08:19:03+00:00"
+     "at": "2026-12-01T02:00:12+00:00"
     }
    },
-   "checked_at": "2026-11-30T08:19:00+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-30T08:19:00+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -104941,21 +105453,21 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-29T07:25:12+00:00"
+     "at": "2026-12-01T02:00:31+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-02-11.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-29T07:25:12+00:00"
+     "at": "2026-12-01T02:00:31+00:00"
     }
    },
-   "checked_at": "2026-11-29T07:24:54+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
     "count": 99,
-    "first_at": "2026-11-29T07:24:54+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "JP",
@@ -104969,23 +105481,23 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:30:04+00:00"
+     "at": "2026-12-01T02:00:28+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-02-12.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:30:04+00:00"
+     "at": "2026-12-01T02:00:28+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 1,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "demote-fast",
+   "how": "steady",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
@@ -105259,20 +105771,12 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.53": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 36599,
-     "in_hosting_list": false,
-     "at": "2026-11-22T19:37:55+00:00"
-    },
-    "hostname": {
-     "ptr": "public-vpn-04-05.vpngate.v4.open.ad.jp",
-     "signal": "datacenter",
-     "matched": "vpngate",
-     "at": "2026-11-22T19:37:55+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-22T19:37:42+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -105719,21 +106223,29 @@
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.85": {
-   "net": "unknown",
+   "net": "datacenter",
    "raw_net": "datacenter",
    "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
+    "asn": {
+     "asn": 36599,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:00:24+00:00"
+    },
+    "hostname": {
+     "ptr": "public-vpn-06-05.vpngate.v4.open.ad.jp",
+     "signal": "datacenter",
+     "matched": "vpngate",
+     "at": "2026-12-01T02:00:24+00:00"
+    }
    },
-   "checked_at": "2026-11-29T07:24:54+00:00",
-   "verdict_at": "2026-11-21T07:05:19+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 99,
-    "first_at": "2026-11-29T07:24:54+00:00"
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "steady",
+   "how": "demote-fast",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
@@ -105881,42 +106393,34 @@
     "asn": {
      "asn": 36599,
      "in_hosting_list": false,
-     "at": "2026-11-26T21:29:52+00:00"
+     "at": "2026-12-01T02:00:15+00:00"
     },
     "hostname": {
      "ptr": "public-vpn-06-11.vpngate.v4.open.ad.jp",
      "signal": "datacenter",
      "matched": "vpngate",
-     "at": "2026-11-26T21:29:52+00:00"
+     "at": "2026-12-01T02:00:15+00:00"
     }
    },
-   "checked_at": "2026-11-26T21:29:46+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-26T21:29:46+00:00",
    "streak": {
     "net": "datacenter",
-    "count": 1,
-    "first_at": "2026-11-26T21:29:46+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "demote-fast",
+   "how": "steady",
    "cc": "JP",
    "asn": 36599,
    "isp": "SoftEther Telecommunication Research Institute, LLC"
   },
   "219.100.37.92": {
-   "net": "datacenter",
+   "net": "unknown",
    "raw_net": "datacenter",
    "reason": {
-    "asn": {
-     "asn": 36599,
-     "in_hosting_list": false,
-     "at": "2026-11-29T07:25:14+00:00"
-    },
-    "hostname": {
-     "ptr": "public-vpn-06-12.vpngate.v4.open.ad.jp",
-     "signal": "datacenter",
-     "matched": "vpngate",
-     "at": "2026-11-29T07:25:14+00:00"
-    }
+    "stale": true,
+    "frozen_days": 8,
+    "note": "step6 freeze cap"
    },
    "checked_at": "2026-11-29T07:24:54+00:00",
    "verdict_at": "2026-11-22T19:37:42+00:00",
@@ -112866,24 +113370,24 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-29T20:31:38+00:00"
+     "at": "2026-12-01T02:01:51+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-29T20:31:38+00:00"
+     "at": "2026-12-01T02:01:51+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-29T20:29:28+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-29T20:29:28+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-29T20:29:28+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "KR",
    "asn": 4766,
    "isp": "Korea Telecom"
@@ -114099,22 +114603,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-27T08:30:31+00:00"
+     "at": "2026-12-01T02:01:01+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-27T08:30:31+00:00"
+     "at": "2026-12-01T02:01:01+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-27T08:29:01+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-07T05:58:01+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-27T08:29:01+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -115165,6 +115669,35 @@
    "asn": 4766,
    "isp": "Korea Telecom"
   },
+  "221.151.211.240": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:01+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:01+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
   "221.152.104.67": {
    "net": "unknown",
    "raw_net": "unknown",
@@ -116145,6 +116678,35 @@
     "net": "unknown",
     "count": 1,
     "first_at": "2026-11-25T21:40:15+00:00"
+   },
+   "how": "first",
+   "cc": "KR",
+   "asn": 4766,
+   "isp": "Korea Telecom"
+  },
+  "221.158.76.75": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 4766,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:53+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:53+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "first",
    "cc": "KR",
@@ -118389,22 +118951,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-20T20:16:36+00:00"
+     "at": "2026-12-01T02:01:20+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-20T20:16:36+00:00"
+     "at": "2026-12-01T02:01:20+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-20T20:15:47+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-27T12:10:01+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-20T20:15:47+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -122770,6 +123332,34 @@
    "asn": 45758,
    "isp": "Advanced Wireless Network Company Limited"
   },
+  "223.205.27.92": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 45758,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:08+00:00"
+    },
+    "hostname": {
+     "ptr": "mx-ll-223.205.27-92.dynamic.3bb.co.th",
+     "signal": "residential",
+     "matched": "dyn",
+     "at": "2026-12-01T02:01:08+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "TH",
+   "asn": 45758,
+   "isp": "Advanced Wireless Network Company Limited"
+  },
   "223.205.89.131": {
    "net": "unknown",
    "raw_net": "residential",
@@ -125730,6 +126320,28 @@
    "asn": 12389,
    "isp": "Rostelecom networks"
   },
+  "31.204.105.242": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 12389,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:02:19+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "RU",
+   "asn": 12389,
+   "isp": "PJSC Rostelecom"
+  },
   "31.207.182.212": {
    "net": "datacenter",
    "raw_net": "datacenter",
@@ -127229,6 +127841,35 @@
    "cc": "RU",
    "asn": 12389,
    "isp": "PJSC Rostelecom"
+  },
+  "37.250.176.181": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 44034,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:07+00:00"
+    },
+    "hostname": {
+     "ptr": "37.250.176.181.bredband.tre.se",
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:02:07+00:00"
+    },
+    "unknown_sub": "insufficient"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "SE",
+   "asn": 44034,
+   "isp": "Hi3G Access AB"
   },
   "38.165.178.73": {
    "net": "unknown",
@@ -130701,22 +131342,22 @@
     "asn": {
      "asn": 16347,
      "in_hosting_list": false,
-     "at": "2026-11-14T22:23:01+00:00"
+     "at": "2026-12-01T02:01:43+00:00"
     },
     "hostname": {
      "ptr": "xdsl.45.152.19.83.srvc.fr",
      "signal": null,
      "matched": null,
-     "at": "2026-11-14T22:23:01+00:00"
+     "at": "2026-12-01T02:01:43+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-14T22:22:33+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-16T16:38:30+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-14T22:22:33+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "FR",
@@ -132333,24 +132974,24 @@
     "asn": {
      "asn": 10001,
      "in_hosting_list": false,
-     "at": "2026-11-21T19:15:32+00:00"
+     "at": "2026-12-01T02:01:13+00:00"
     },
     "hostname": {
      "ptr": "i49-128-142-194.us.mics.ne.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-21T19:15:32+00:00"
+     "at": "2026-12-01T02:01:13+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-21T19:14:01+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-21T19:14:01+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-21T19:14:01+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "JP",
    "asn": 10001,
    "isp": "Mics Network Corporation"
@@ -134563,6 +135204,28 @@
    "asn": 41682,
    "isp": "JSC \"ER-Telecom Holding\""
   },
+  "5.43.132.192": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 48642,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:02:13+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "RU",
+   "asn": 48642,
+   "isp": "Joint stock company \"For\""
+  },
   "5.55.241.169": {
    "net": "unknown",
    "raw_net": "residential",
@@ -135998,6 +136661,35 @@
     "first_at": "2026-11-26T21:29:46+00:00"
    },
    "how": "steady",
+   "cc": "TH",
+   "asn": 133481,
+   "isp": "AIS Fibre"
+  },
+  "58.136.237.222": {
+   "net": "unknown",
+   "raw_net": "unknown",
+   "reason": {
+    "asn": {
+     "asn": 133481,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:49+00:00"
+    },
+    "hostname": {
+     "ptr": null,
+     "signal": null,
+     "matched": null,
+     "at": "2026-12-01T02:01:49+00:00"
+    },
+    "unknown_sub": "no-ptr"
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "unknown",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
    "cc": "TH",
    "asn": 133481,
    "isp": "AIS Fibre"
@@ -138069,24 +138761,24 @@
     "asn": {
      "asn": 4713,
      "in_hosting_list": false,
-     "at": "2026-11-30T08:19:51+00:00"
+     "at": "2026-12-01T02:01:03+00:00"
     },
     "hostname": {
      "ptr": "i58-89-185-112.s41.a013.ap.plala.or.jp",
      "signal": null,
      "matched": null,
-     "at": "2026-11-30T08:19:51+00:00"
+     "at": "2026-12-01T02:01:03+00:00"
     },
     "unknown_sub": "insufficient"
    },
-   "checked_at": "2026-11-30T08:19:00+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-30T08:19:00+00:00",
    "streak": {
     "net": "unknown",
-    "count": 1,
-    "first_at": "2026-11-30T08:19:00+00:00"
+    "count": 99,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "first",
+   "how": "steady",
    "cc": "JP",
    "asn": 4713,
    "isp": "NTT DOCOMO BUSINESS,Inc."
@@ -140167,22 +140859,22 @@
     "asn": {
      "asn": 4766,
      "in_hosting_list": false,
-     "at": "2026-11-25T21:40:33+00:00"
+     "at": "2026-12-01T02:01:09+00:00"
     },
     "hostname": {
      "ptr": null,
      "signal": null,
      "matched": null,
-     "at": "2026-11-25T21:40:33+00:00"
+     "at": "2026-12-01T02:01:09+00:00"
     },
     "unknown_sub": "no-ptr"
    },
-   "checked_at": "2026-11-25T21:40:15+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-02T07:50:23+00:00",
    "streak": {
     "net": "unknown",
     "count": 99,
-    "first_at": "2026-11-25T21:40:15+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "steady",
    "cc": "KR",
@@ -145694,18 +146386,26 @@
    "net": "unknown",
    "raw_net": "residential",
    "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
+    "asn": {
+     "asn": 17676,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:01:42+00:00"
+    },
+    "hostname": {
+     "ptr": "softbank060137122174.bbtec.net",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:01:42+00:00"
+    }
    },
-   "checked_at": "2026-11-18T07:26:27+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-11-18T07:26:27+00:00",
    "streak": {
     "net": "residential",
-    "count": 99,
-    "first_at": "2026-11-18T07:26:27+00:00"
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
-   "how": "promote-ok",
+   "how": "promote-wait",
    "cc": "JP",
    "asn": 17676,
    "isp": "SoftBank Corp."
@@ -146472,6 +147172,34 @@
     "net": "residential",
     "count": 1,
     "first_at": "2026-10-07T23:04:50+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "JP",
+   "asn": 17676,
+   "isp": "SoftBank Corp."
+  },
+  "60.155.217.135": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 17676,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:23+00:00"
+    },
+    "hostname": {
+     "ptr": "softbank060155217135.bbtec.net",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:02:23+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "promote-wait",
    "cc": "JP",
@@ -148646,21 +149374,21 @@
     "asn": {
      "asn": 17676,
      "in_hosting_list": false,
-     "at": "2026-10-17T20:37:48+00:00"
+     "at": "2026-12-01T02:02:17+00:00"
     },
     "hostname": {
      "ptr": "softbank060095184243.bbtec.net",
      "signal": "residential",
      "matched": "bb",
-     "at": "2026-10-17T20:37:48+00:00"
+     "at": "2026-12-01T02:02:17+00:00"
     }
    },
-   "checked_at": "2026-10-17T20:35:39+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
    "verdict_at": "2026-10-17T20:35:39+00:00",
    "streak": {
     "net": "residential",
     "count": 1,
-    "first_at": "2026-10-17T20:35:39+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "promote-wait",
    "cc": "JP",
@@ -153712,6 +154440,28 @@
    "asn": 12389,
    "isp": "Primorye NET"
   },
+  "77.34.103.7": {
+   "net": "datacenter",
+   "raw_net": "datacenter",
+   "reason": {
+    "asn": {
+     "asn": 12389,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:02:03+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "datacenter",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "first",
+   "cc": "RU",
+   "asn": 12389,
+   "isp": "PJSC Rostelecom"
+  },
   "77.34.106.213": {
    "net": "unknown",
    "raw_net": "datacenter",
@@ -154960,19 +155710,21 @@
    "isp": "Intersvyaz-2 JSC"
   },
   "78.29.53.144": {
-   "net": "unknown",
+   "net": "datacenter",
    "raw_net": "datacenter",
    "reason": {
-    "stale": true,
-    "frozen_days": 8,
-    "note": "step6 freeze cap"
+    "asn": {
+     "asn": 8369,
+     "in_hosting_list": true,
+     "at": "2026-12-01T02:00:53+00:00"
+    }
    },
-   "checked_at": "2026-11-18T20:29:43+00:00",
-   "verdict_at": "2026-11-18T20:29:43+00:00",
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
    "streak": {
     "net": "datacenter",
     "count": 1,
-    "first_at": "2026-11-18T20:29:43+00:00"
+    "first_at": "2026-12-01T02:00:05+00:00"
    },
    "how": "demote-fast",
    "cc": "RU",
@@ -155842,6 +156594,34 @@
    "cc": "AE",
    "asn": 5384,
    "isp": "EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC"
+  },
+  "83.226.242.95": {
+   "net": "unknown",
+   "raw_net": "residential",
+   "reason": {
+    "asn": {
+     "asn": 8434,
+     "in_hosting_list": false,
+     "at": "2026-12-01T02:02:11+00:00"
+    },
+    "hostname": {
+     "ptr": "c-83-226-242-95.bbcust.telenor.se",
+     "signal": "residential",
+     "matched": "bb",
+     "at": "2026-12-01T02:02:11+00:00"
+    }
+   },
+   "checked_at": "2026-12-01T02:00:05+00:00",
+   "verdict_at": "2026-12-01T02:00:05+00:00",
+   "streak": {
+    "net": "residential",
+    "count": 1,
+    "first_at": "2026-12-01T02:00:05+00:00"
+   },
+   "how": "promote-wait",
+   "cc": "SE",
+   "asn": 8434,
+   "isp": "Telenor Sverige AB"
   },
   "83.24.151.114": {
    "net": "unknown",
